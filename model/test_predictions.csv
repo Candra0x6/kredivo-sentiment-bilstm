@@ -1,0 +1,225 @@
+rating,label,komentar,clean_text,pred_label,prob_negative,prob_positive,benar
+1,negative,spam telponya mengganggu,spam telponya mengganggu,negative,0.7719,0.2281,True
+1,negative,knpa selesai bayar udah gak bisa di pakai mana gak bisa chat admin atau yg lain aneh juga aplikasi ini minta pin aja sampai berjam-jam gak di kirim juga,knpa selesai bayar tidak tidak chat aneh aplikasi minta pin sampai berjam jam tidak kirim,negative,0.9958,0.0042,True
+1,negative,udah bayar tepat jatuh tempo giliran lunas ga bisa lgi di pake apk ga jelas,bayar tepat jatuh tempo giliran lunas tidak aplikasi tidak jelas,negative,0.9929,0.0071,True
+5,positive,semoga di trima,semoga trima,positive,0.0116,0.9884,True
+1,negative,mohon hapus data saya,hapus data,negative,0.921,0.079,True
+5,positive,sangat cocok untuk di gunakan,cocok gunakan,positive,0.0836,0.9164,True
+1,negative,"KALO BELUM JATUH TEMPO GA USAH NELPONIN MULU KENAPA MIN, BERISIK BGT. SAYA UDAH 1 TAHUN PAKE GA PERNAH TELAT BAYAR, GAUSAH BERISIK",belum jatuh tempo tidak usah nelponin mulu berisik tahun tidak pernah telat bayar gausah berisik,negative,0.9955,0.0045,True
+1,negative,erlalu ribet,erlalu rumit,positive,0.197,0.803,False
+1,negative,"APLIKASI BANYAK ERRORNYA, TIAP BULAN DAPAT REWARD POIN, SEKARANG SUSAH DI KLAIM, HAPUS APLIKASI DAN DOWNLOAD LAGI MALAH SUSAH LOG-IN NYA, AMPAS",aplikasi banyak errornya bulan reward poin sekarang sulit klaim hapus aplikasi download malah sulit masuk in jelek,negative,0.9849,0.0151,True
+5,positive,maaf saya mau bertanya .knpa ya sya ga bisa bka akun kridivonya. mu bka ini mlh ad tulisan coba pke versi terbaru tp sya dah klik tp ga bisa Ter bka,maaf bertanya knpa sya tidak bka akun kridivonya mu bka mlh ad tulisan coba pke versi terbaru tapi sya dah klik tapi tidak ter bka,negative,0.947,0.053,False
+1,negative,dc orang timur resek,penagih orang timur resek,negative,0.8714,0.1286,True
+1,negative,salalu di tolak,salalu tolak,negative,0.972,0.028,True
+1,negative,parah gak bisa kasih keringanan bunga gede denda perhari,buruk tidak kasih keringanan bunga gede denda perhari,negative,0.9744,0.0256,True
+1,negative,lebay,lebay,positive,0.1694,0.8306,False
+5,positive,omagah sangat membantu,omagah membantu,positive,0.0248,0.9752,True
+1,negative,"terlalu bawel, baru telat berapa hari udah ancam"".. mending pinjam diaplikasi lainnya... kurang ramah operatornya",terlalu bawel baru telat berapa hari ancam mending pinjam diaplikasi lainnya kurang ramah operatornya,negative,0.9589,0.0411,True
+5,positive,apk yg bermanfaat bagi saya Terima kasih,aplikasi manfaat bagi terima kasih,positive,0.0308,0.9692,True
+5,positive,"sangat membantu, tenor ringan, bunga ringan, limit muncul lg stlh dbayar,",membantu tenor ringan bunga ringan limit muncul stlh dbayar,positive,0.0041,0.9959,True
+5,positive,mudah dan cepat,mudah cepat,positive,0.0017,0.9983,True
+1,negative,aplikasi najisssss,aplikasi najis,positive,0.4119,0.5881,False
+1,negative,"busuk aplikasinya, gua pernah pake cuma 400 belum jatuh tempo, no gua udh di telponin bae sehari bisa 20x, mau tidur pun gaenak, jangan coba coba download aplikasi ini gua sangat sangat saranin",busuk aplikasi pernah belum jatuh tempo no telponin bae sehari tidur gaenak jangan coba coba download aplikasi saranin,negative,0.9497,0.0503,True
+1,negative,"bisa tidak,,gak usah ksi bintang",tidak tidak usah ksi bintang,negative,0.9865,0.0135,True
+1,negative,tidak pernah di acc dari sekian lama pengajuan,tidak pernah setuju sekian lama pengajuan,negative,0.9544,0.0456,True
+1,negative,kecewaaaaa bangattt,kecewa bangat,negative,0.8002,0.1998,True
+5,positive,sangat membantu sekali di saat urgent sangat satset no ribet no drama love love buat kredivoo❤❤❤❤,membantu urgent satset no rumit no drama love love kredivoo,positive,0.0952,0.9048,True
+1,negative,setan babi kau,setan babi kau,positive,0.2061,0.7939,False
+1,negative,tagihan lunas akun malah di blockir aneh apk ga jelas,tagihan lunas akun malah blockir aneh aplikasi tidak jelas,negative,0.995,0.005,True
+1,negative,"saya sebelumnya di PHK, jadi saya tdk bisa membayar tagihan. tapi setelah saya dapat pekerjaan lagi, maka saya punya niat baik untuk membayar semua tagihan beserta bunganya, dengan harapan Akun Kredivo saya bisa aktif kembali, tapi setelah saya membayar lunas, akun saya tidak bisa digunakan atau di tangguhkan. kredivo skrg semakin tidak jelas.",sebelumnya phk tidak membayar tagihan tapi setelah pekerjaan maka punya niat baik membayar tagihan beserta bunga harapan akun kredivo aktif kembali tapi setelah membayar lunas akun tidak digunakan tangguhkan kredivo skrg semakin tidak jelas,negative,0.9944,0.0056,True
+1,negative,"baru daftar sudah dapat limit, Malah akun di blokir permanen gak jelas",baru daftar limit malah akun blokir permanen tidak jelas,negative,0.9995,0.0005,True
+5,positive,proses cepat pokoknya,proses cepat pokoknya,positive,0.0079,0.9921,True
+1,negative,udah di setujui dapet limit 1juta. Giliran pas mau di belajakan pembayaran langsung di blokir permanen dong.gimana konsep nya ini.unistal saya tidak punya pinjaman di apk kredivo hapus data2 saya paham.,setujui dapet limit juta giliran pas belajakan pembayaran langsung blokir permanen konsep unistal tidak punya pinjaman aplikasi kredivo hapus data paham,negative,0.9317,0.0683,True
+5,positive,sangat menarik,menarik,positive,0.0474,0.9526,True
+1,negative,"Apk GK jelas, sudah lebih 10 kali pendaftaran, tapi GK pernah lolos",aplikasi tidak jelas kali pendaftaran tapi tidak pernah lolos,negative,0.9889,0.0111,True
+5,positive,"saya sangat senang dengan kredivo, benar2 sangat membantu.. ini pemakaian ke 3 saya",senang kredivo benar membantu pemakaian,positive,0.0042,0.9958,True
+1,negative,Kek taik ini kredivo. saya termasuk costumer loyal dan gak pernah telat bayar tagihan. tapi giliran mau penghapusan aku di uber-uber. emang babik ini. udah saya coba hubungan costumer service masih aja sama. gak ada jelas buat penghapusan akun. bintang satu buat kalian.,kek taik kredivo termasuk costumer loyal tidak pernah telat bayar tagihan tapi giliran penghapusan uber uber babik coba hubungan costumer service tidak jelas penghapusan akun bintang satu kalian,negative,0.9888,0.0112,True
+1,negative,"dikasih limit gede,tapi pas mau ngambil barang yang harganya ga sampek separuh dari limit aja ditolak transaksinyaa.. sebenernya niat gasiih ngasih limitnyaa, apa cuma boongan aja limitnya?",dikasih limit gede tapi pas ngambil barang harganya tidak sampek separuh limit tolak transaksinyaa sebenernya niat gasiih ngasih limitnyaa boongan limit,negative,0.9826,0.0174,True
+1,negative,tipu penipu...,tipu tipu,negative,0.9487,0.0513,True
+1,negative,"aneh padahal lancar bayarnya trus malah skrng ga bisa di gunain di tolak terus aneh, udh mau uninstal aja ga jelas pembayaran nya juga sudah lunas dan tidak ada tunggakan lagi, kecewa",aneh padahal lancar bayarnya trus malah skrng tidak gunain tolak terus aneh uninstal tidak jelas pembayaran lunas tidak tunggakan kecewa,negative,0.9988,0.0012,True
+5,positive,saya kasih bintang 5 mudah-mudahan tidak mengecewakan,kasih bintang mudah mudahan tidak mengecewakan,positive,0.0824,0.9176,True
+1,negative,cuma 1 kali transaksi,kali transaksi,negative,0.51,0.49,True
+1,negative,"cuma bisa transaksi 20rb, setelah itu gabisa lagi aplikasi apaan coba ngasih minjem 20rb doang",transaksi ribu setelah gabisa aplikasi apaan coba ngasih minjem ribu,negative,0.9922,0.0078,True
+5,positive,memudahkan berbelanja apalgi di tanggal tua,memudahkan berbelanja apalgi tanggal tua,positive,0.1579,0.8421,True
+5,positive,"Alhamdulillah, Sdh bisa masuk lagi ke Applikasi",alhamdulillah masuk applikasi,positive,0.1562,0.8438,True
+1,negative,iklan mu menyulitkan orang,iklan mu menyulitkan orang,negative,0.7756,0.2244,True
+1,negative,ok,oke,positive,0.0606,0.9394,False
+1,negative,promosi iklannya kurang bagus dan suka menjebak,promosi iklannya kurang bagus suka menjebak,positive,0.1989,0.8011,False
+1,negative,"aplikasi apaan si, baru daftar udah di tolak ga jelas bgt",aplikasi apaan baru daftar tolak tidak jelas,negative,0.999,0.001,True
+5,positive,"mantaff, sukses dalam berkiprah diperbankan Indonesia 👍",mantaff sukses berkiprah diperbankan indonesia,positive,0.2895,0.7105,True
+5,positive,belanja hemat,belanja hemat,positive,0.2176,0.7824,True
+1,negative,GAK BISA HAPUS AKUN !!!!,tidak hapus akun,negative,0.9964,0.0036,True
+5,positive,apk nya sangat luar biasa,aplikasi luar biasa,negative,0.756,0.244,False
+1,negative,sangat kecewa karena ga bisa ambil lagi pdahal sdah lunas,kecewa tidak ambil pdahal sdah lunas,negative,0.9805,0.0195,True
+1,negative,"jelek banget penanganan kredivo, tagihan wifi tidak dibayarkan padahal limit kredivo sdh berkurang, disuruh menghubungi provider, sudah dihubungi memang tdk ada dana masuk, kata provider ss bukti tagihan myTelkomsel sdh cukup kalau dana tidak masuk tapi kredivo tetap minta chat dari provider sdngkn provider tdk bisa lewat email nelpon sana sini hbis pulsaku buat nelpon tidak ada solusi, bayangkan kalau bayar tagihan wifi orang lain bagaimana cara menanganinya, ini tagihan wifi sendiri aja muter2",jelek penanganan kredivo tagihan wifi tidak dibayarkan padahal limit kredivo berkurang disuruh menghubungi provider dihubungi tidak dana masuk kata provider ss bukti tagihan mytelkomsel cukup dana tidak masuk tapi kredivo tetap minta chat provider sdngkn provider tidak lewat email nelpon sana sini hbis pulsaku nelpon tidak solusi bayangkan bayar tagihan wifi orang cara menanganinya tagihan wifi sendiri muter,negative,0.9721,0.0279,True
+5,positive,sangat puas dgn layanan kredivo ini,puas layanan kredivo,positive,0.004,0.996,True
+1,negative,Tagihan Rp1.3jt. denda Rp460rb. telat 3 hari. gila denda gede bgt. 😡😡😡😡,tagihan rp juta denda rp ribu telat hari gila denda gede,negative,0.9518,0.0482,True
+5,positive,Transaski ya cepat mantap,transaski cepat mantap,positive,0.0086,0.9914,True
+5,positive,sangat membantu di kala ada kebutuhan yg mendadak,membantu kala kebutuhan mendadak,positive,0.0028,0.9972,True
+1,negative,"APK GA JELAS, GILIRAN TELAT BAYAR DI TAMBAH MASA PEMBAYAN 2 BULAN, DARI PEMBAYARAN UNTUK 12 MENJADI 14BULAN, GILIRAN DI BAYAR JAUH JAUH HARI SEBELUM JATUH TEMPO, MALAH HP NYA YANG DI KUNCI.",aplikasi tidak jelas giliran telat bayar tambah masa pembayan bulan pembayaran menjadi bulan giliran bayar jauh jauh hari sebelum jatuh tempo malah hp kunci,negative,0.9952,0.0048,True
+5,positive,kredivo the best dari aplikasi yang lain sangat membantu dalam kesulitan,kredivo the terbaik aplikasi membantu kesulitan,positive,0.0017,0.9983,True
+5,positive,sanggat membantu,sanggat membantu,positive,0.0248,0.9752,True
+1,negative,"apk kocak udh 10x ngjuin gapernah berhasil,udah nunggu 3 bulan sekali tetap gagal terus ,cuhh",aplikasi kocak ngjuin gapernah berhasil nunggu bulan tetap gagal terus cuhh,negative,0.9485,0.0515,True
+5,positive,pinjam di kredivo mudah tanpa ribet hanya hitungan menit langsung cair,pinjam kredivo mudah tanpa rumit hitungan menit langsung cair,positive,0.0139,0.9861,True
+1,negative,"hahaha...telat 7 hari datang kerumah loh DC nya guys...hati"" yg mau minjam disini.",hahaha telat hari datang kerumah loh penagih guys hati minjam disini,negative,0.9892,0.0108,True
+5,positive,Kredixo emangnya.. no Ribet. no LEMOT..,kredixo emangnya no rumit no lambat,negative,0.6902,0.3098,False
+1,negative,baru ngajuin udh di tolak. klo ada ap² sya gak mau tanggung jawab,baru ngajuin tolak ap sya tidak tanggung jawab,negative,0.9936,0.0064,True
+1,negative,"pelayanan buruk , pembayaran tidak pernah terlambat tetapi pinjaman tidak di setujui",layanan jelek pembayaran tidak pernah terlambat tapi pinjaman tidak setujui,negative,0.9795,0.0205,True
+1,negative,"bohong kata nya bunga nya 0 persen,ternyata terlambat 3 hari aja stor 300 kok menjadi 400 jd bunga nya tdk sesuai nol persen",bohong kata bunga persen ternyata terlambat hari stor menjadi jd bunga tidak sesuai nol persen,negative,0.9596,0.0404,True
+1,negative,"awalnya memang bagus transaksi selalu lancar tidak ada kendala, tapi makin kesini setiap kali transaksi menggunakan voucher cashback point tidak pernah masuk, sudah menghubungi cs tp tidak pernah follow up alasannya tidak berhasil padahal sudah melampirkan bukti transaksi lengkap. bbrp kali gagal responnya selalu sperti itu. lama² kecewa juga sy merasa dibohongi sebagai customer.",awalnya bagus transaksi selalu lancar tidak kendala tapi makin kesini kali transaksi menggunakan voucher cashback point tidak pernah masuk menghubungi layanan tapi tidak pernah follow up alasannya tidak berhasil padahal melampirkan bukti transaksi lengkap bbrp kali gagal responnya selalu sperti lama kecewa merasa dibohongi customer,negative,0.9951,0.0049,True
+5,positive,"Alhamdulillah, sangat membantu dalam kebutuhan saya. Dan Saya selama ini berusaha menjaga nama baik agar kedepannya Saya masih dpt kepercayaan dalam menggunakan aplikasi kredivo. Thanks Kredivo",alhamdulillah membantu kebutuhan selama berusaha menjaga nama baik kedepannya dpt kepercayaan menggunakan aplikasi kredivo terima kasih kredivo,positive,0.0092,0.9908,True
+1,negative,pemblokiran akun permanen yang tidak transparan.,pemblokiran akun permanen tidak transparan,negative,0.991,0.009,True
+5,positive,terbaik,terbaik,positive,0.0227,0.9773,True
+1,negative,"Lebih baik tidak usah pinjam pinjaman online lagi , sangat tidak recomended bagi yang berekonomi menengah kebawah",baik tidak usah pinjam pinjaman online tidak rekomendasi bagi berekonomi menengah kebawah,negative,0.8518,0.1482,True
+1,negative,pasti di tolak pengajuan saya. auto hapus kredivo dan hapus juga . data saya,pasti tolak pengajuan auto hapus kredivo hapus data,negative,0.9853,0.0147,True
+1,negative,"sudah lunas tidak ada tunggakan, malah diblokir !!!",lunas tidak tunggakan malah blokir,negative,0.9977,0.0023,True
+5,positive,bagus apk nya,bagus aplikasi,positive,0.0127,0.9873,True
+5,positive,cukup memudahkan dengan aplikasi ini,cukup memudahkan aplikasi,positive,0.0785,0.9215,True
+1,negative,gajelas kredifo pdhl slalu byr TPI kredit skor turun dan ga bsa diambil gimna mau naikin kredit cobaaa???,gajelas kredifo padahal slalu byr tapi kredit skor turun tidak diambil gimna naikin kredit coba,negative,0.9833,0.0167,True
+1,negative,kenapa saya tidak bisa melakukan transaksi lagi padahal saya sudah melunasi semuanya mohon untuk diperbaiki lagi,tidak melakukan transaksi padahal melunasi semuanya diperbaiki,negative,0.9969,0.0031,True
+1,negative,penipuuuuuuuuuu KAUUUUUUUUU OHH INI KREDIVO ANCAM SAYA YA????,tipu kau ohh kredivo ancam,negative,0.51,0.49,True
+5,positive,mantapp cepatt,mantapp cepatt,positive,0.1259,0.8741,True
+1,negative,Jangan ada yg pinjam kalau gak mau di datangin DC,jangan pinjam tidak datangin penagih,negative,0.9783,0.0217,True
+5,positive,proses daftar cepat tanpa ribet,proses daftar cepat tanpa rumit,positive,0.0093,0.9907,True
+1,negative,kredivo jelek tiba tiba akun saya di blokir permanen,kredivo jelek tiba tiba akun blokir permanen,negative,0.9992,0.0008,True
+1,negative,kurang tau data bagus di kasih c parah emang,kurang tau data bagus kasih buruk,negative,0.7752,0.2248,True
+1,negative,"Tolong dong buat pihak kredivo cara nangihnya jangan sampe ngechat kasar mana vn juga ngata""in tapi langsung d hps pesannya, padahal sama"" manusia tapi seolah"" yang ngutang kaya babi bisa seenaknya kaya gitu 😭 sampe saya tremor saking takutnya saya udah bayar malah minta buktinya di kasih bukti malah ngata""in juga, di kira saya mau nipu kali ya 😭 gak mau lagi saya pinjam di sini",pihak kredivo cara nangihnya jangan sampe ngechat kasar vn ngata in tapi langsung hps pesannya padahal manusia tapi seolah ngutang kaya babi seenaknya kaya gitu sampe tremor saking takutnya bayar malah minta buktinya kasih bukti malah ngata in kira tipu kali tidak pinjam sini,negative,0.9901,0.0099,True
+1,negative,bukannya membantu malah bunganya besar sekali lebih baik minjem di bank anjg,bukannya membantu malah bunga besar baik minjem bank anjg,positive,0.0891,0.9109,False
+1,negative,hoax sja...kita ajukan d tolak,hoax sja ajukan tolak,negative,0.9767,0.0233,True
+1,negative,limit geidi tapi yang bisa ditarik cuma gocap udah gitu kita narik 50 ribu itu ga pas 50 kebanyakan admin nya pokonya ga rekomen banget,limit geidi tapi ditarik gocap gitu narik ribu tidak pas kebanyakan pokonya tidak rekomen,negative,0.957,0.043,True
+5,positive,"aplikasinya sangat bgus, dan cepat di proses pinjaman ya",aplikasi bagus cepat proses pinjaman,positive,0.0039,0.9961,True
+5,positive,"saya sangat berterimakasi atas bantuan kredivo selama ini, semoga tetep dapat kerjasama",berterimakasi atas bantuan kredivo selama semoga tetep kerjasama,positive,0.0194,0.9806,True
+1,negative,biaya keterlambatannya terlalu sadis,biaya keterlambatannya terlalu sadis,negative,0.9472,0.0528,True
+5,positive,bismillahirrahmanirrahim semoga bisa membantu saya jika saya lagi butuh 😊🤲🤲 alhamdulillah kredivo emang bagus bngt sungguh sangat membantu saya terimakasih kredivo semoga lebih sukses slalu 🫰😍😍,bismillahirrahmanirrahim semoga membantu butuh alhamdulillah kredivo bagus sungguh membantu terimakasih kredivo semoga sukses slalu,positive,0.0006,0.9994,True
+5,positive,puas dengan pelayanan,puas layanan,positive,0.0114,0.9886,True
+1,negative,"pengajuan saya di tolak jadi pertanggal 15.10.26 saya kluar dari aplikasi Kridivo.tolong jaga data saya jangan sampai disalah gunakan karna ulasan ini sebagai bukti digital klau pengajuan saya di tolak,trimakasih",pengajuan tolak pertanggal kluar aplikasi kridivo jaga data jangan sampai disalah gunakan ulasan bukti digital klau pengajuan tolak terima kasih,negative,0.9905,0.0095,True
+1,negative,ga jelas,tidak jelas,negative,0.975,0.025,True
+5,positive,mantap dan bunganya sangat rendah... terimakasih kredivo jos makotop,mantap bunga rendah terimakasih kredivo jos makotop,positive,0.014,0.986,True
+1,negative,Selalu gagal dalam pendaptaran,selalu gagal pendaptaran,negative,0.736,0.264,True
+5,positive,aplikasi paling koperatif,aplikasi koperatif,positive,0.4602,0.5398,True
+5,positive,mudah2an bisa membantu,mudah an membantu,positive,0.0032,0.9968,True
+1,negative,Aplikasi gak jelas bayar telat 1x langsung di block permanent gak jelas banget kalo emang gak mau ada konsumen gausah tarik konsumen!!!!,aplikasi tidak jelas bayar telat langsung block permanent tidak jelas tidak konsumen gausah tarik konsumen,negative,0.994,0.006,True
+1,negative,"baru saja isi paket 75k tertulis 15GB, paket OMG, yang masuk hanya 5GB",baru isi paket tertulis gb paket omg masuk gb,positive,0.1103,0.8897,False
+1,negative,kecewa berat sama kredivo,kecewa berat kredivo,positive,0.498,0.502,False
+1,negative,tagihan sudah lunas pengajuan lagi kok di tolak penilaian saya sangat kecewa dan buruk sekali aplikasi ini padahal gak pernah telat pengajuan lagi kok di tolak,tagihan lunas pengajuan tolak penilaian kecewa jelek aplikasi padahal tidak pernah telat pengajuan tolak,negative,0.9998,0.0002,True
+1,negative,Terlalu memaksa team penagih nya di bilangin saya ada uang tanggal 5 ini maksa sekali harus hari ini di bayar padahal ya kalau ada bunga jugak saya bayar kredivo tenang saja saya tida akan pergi pasti saya lunasin ada bunga saya bayar,terlalu memaksa team penagih bilangin uang tanggal maksa harus hari bayar padahal bunga jugak bayar kredivo tenang tida pergi pasti lunasin bunga bayar,negative,0.9941,0.0059,True
+1,negative,Banyak modus penipuan. Ga merasa punya hutang ditagih DC,banyak modus penipuan tidak merasa punya hutang ditagih penagih,negative,0.9596,0.0404,True
+1,negative,tolong kk hapus data sy permanen karena sy tidak ada pijaman di aplikasi keridivo karena pengajuan sy selalu gagal JD sy tidak punya hutang di keriditvo,kk hapus data permanen tidak pijaman aplikasi keridivo pengajuan selalu gagal jd tidak punya hutang keriditvo,negative,0.9855,0.0145,True
+1,negative,"saya cuma kasih 1 bitang ya dulu ya, karena beberapa bln ini, saya menggunakan kredivo, dan setiap bayar 1 minggu sebelum jatuh tempo, tiba2 saya cek kredivo skor awalnya B, sekarang C, ga tau tiba2 ko lk berubah. padahal saya masih ada tagihan berjalan, dan masih jauh jatuh temponnya. Pokoknya 1 Bintang sudah cukup untuk aplikasi seperti ini, dan kedepannya perbaiki algoritma sistemnya, jangan debitur yg rajin membayar, tiba2 skor di turunkan. Pelajara buat APLIKASI LAINNYA JUGA.",kasih bitang dulu beberapa bulan menggunakan kredivo bayar minggu sebelum jatuh tempo tiba cek kredivo skor awalnya sekarang tidak tau tiba ko lk berubah padahal tagihan berjalan jauh jatuh temponnya pokoknya bintang cukup aplikasi seperti kedepannya perbaiki algoritma sistemnya jangan debitur rajin membayar tiba skor turunkan pelajara aplikasi lainnya,negative,0.9927,0.0073,True
+5,positive,ok banget kredivo,oke kredivo,positive,0.0187,0.9813,True
+1,negative,tidak rekomended apk ngk guna,tidak rekomended aplikasi ngk guna,negative,0.8958,0.1042,True
+5,positive,Sangat membantu.. Mksih kredivo dh di acc 😊 love u kredivo,membantu mksih kredivo setuju love kredivo,positive,0.0021,0.9979,True
+1,negative,aplikasi penipuan ini,aplikasi penipuan,negative,0.7856,0.2144,True
+1,negative,saya mau login lagi ke akun kredivo .. cuman lupa no. hp nya karna sudah lama hilang nomer nya,masuk akun kredivo cuman lupa no hp lama hilang nomer,positive,0.127,0.873,False
+1,negative,"tolong jangan salah gunakan akun ini, karena saya sudah tidak memakai aku ini lagi",jangan salah gunakan akun tidak memakai,negative,0.9908,0.0092,True
+1,negative,"menurut saya bungannya cukup besar 16,14 %. saya coba cek 600 Rbu selama 3x bayar, sebulannya 232.820 rp dan kalau d total 3x bayar jadi 698.460 rp hampir 100rbu. menurut saya bungan dari apk kredivo itu mencekik. knpa mencekik, sekarang kita bedah sedikit, rata2 yg meminjam uang itu orang ke pepet. mulai dari cicilan, kebutuhan, brobat dll. nah apk ini hnya mesin peraup uang orang ke pepet. Tolong lebih d perhitungkan lagi soal bunganya yg terlalu tinggi.",menurut bungannya cukup besar coba cek rbu selama bayar sebulannya rp total bayar rp hampir rbu menurut bungan aplikasi kredivo berat knpa berat sekarang bedah sedikit rata meminjam uang orang pepet mulai cicilan kebutuhan brobat dll nah aplikasi hnya mesin peraup uang orang pepet perhitungkan soal bunga terlalu tinggi,negative,0.9464,0.0536,True
+5,positive,mantap sekali aplikaainya,mantap aplikaainya,positive,0.0177,0.9823,True
+5,positive,layanan baik,layanan baik,positive,0.0541,0.9459,True
+1,negative,"sudah ganti pin, atau apalah.. masih tetep salah.. no handphone dan pasword yg anda masukan salah.. gimana ini, tolong bantu lah.. balikin akun saya, ada tagihan soalnya ..",ganti pin apalah tetep salah no handphone pasword masukan salah bantu balikin akun tagihan,negative,0.9545,0.0455,True
+1,negative,pendaftaran ditolak😠,pendaftaran tolak,negative,0.9944,0.0056,True
+5,positive,mantapss,mantapss,positive,0.1694,0.8306,True
+1,negative,sangat buruk akun di blokir permanen padah tidak telat bayar tiba2 di blokir permanen,jelek akun blokir permanen padah tidak telat bayar tiba blokir permanen,negative,0.9997,0.0003,True
+5,positive,"sangat² mudah dan cepat prosesnya, terimakasih kredivo sukses slalu🙏",mudah cepat prosesnya terimakasih kredivo sukses slalu,positive,0.0006,0.9994,True
+1,negative,kocak udh pelunasan mau pinjam lagi malah gak bisa gimana si,kocak pelunasan pinjam malah tidak,negative,0.9872,0.0128,True
+5,positive,"cepat, tepat & akurat",cepat tepat akurat,positive,0.0193,0.9807,True
+5,positive,ok mantap,oke mantap,positive,0.0101,0.9899,True
+5,positive,kredivo hebat,kredivo hebat,positive,0.0505,0.9495,True
+1,negative,"cicilan gak pernah telat selalu tepat waktu dan tidak ada tagihan lgy tiba tiba akun di blokir permanen,kredivo gak jelas",cicilan tidak pernah telat selalu tepat tidak tagihan lgy tiba tiba akun blokir permanen kredivo tidak jelas,negative,0.9996,0.0004,True
+1,negative,"aplikasi tidak jelas,tiba2 akun di blokir permanen,padahal pembayaran lancar terus gak pernah ada kendala",aplikasi tidak jelas tiba akun blokir permanen padahal pembayaran lancar terus tidak pernah kendala,negative,0.9998,0.0002,True
+5,positive,cepat respon,cepat respons,positive,0.0229,0.9771,True
+5,positive,Sangat mudah digunakan dan bermanfaat bagi yang membutuhkan dan tanggung jawab ya 🫶,mudah digunakan manfaat bagi membutuhkan tanggung jawab,positive,0.0021,0.9979,True
+1,negative,semoga kamu bahagia,semoga bahagia,positive,0.0116,0.9884,False
+1,negative,parah banget habis di lunasin semua skor turun limit gak bisa digunakan... sumpah kecewa banget,buruk habis lunasin skor turun limit tidak digunakan sumpah kecewa,negative,0.9908,0.0092,True
+1,negative,"saya sebel deh sama kredivo, di saat telat bayar justru bunganya nambah terus seminggu entah berapa kali, saya punya tagihan gak nyampe 200 saya tunda dulu soalnya lagi kosong, pas saya mau bayar tau tau udah 275. bener² rentenir",sebel kredivo telat bayar justru bunga nambah terus seminggu entah berapa kali punya tagihan tidak nyampe tunda dulu kosong pas bayar tau tau benar rentenir,negative,0.9527,0.0473,True
+5,positive,kredivo emang the best,kredivo the terbaik,positive,0.0042,0.9958,True
+1,negative,kacau,kacau,negative,0.8294,0.1706,True
+5,positive,bagus dan terpercaya,bagus terpercaya,positive,0.0054,0.9946,True
+1,negative,"Pembayaran tidak telat di telpon terus disuruh bayar, kalo udah telat sih gak apa apa di telpon 100 kali sehari juga. Bikin gak nyaman, kapok pinjem disini lagi. CS nya juga gak sopan, nyerocos mulu.",pembayaran tidak telat telpon terus disuruh bayar telat tidak telpon kali sehari tidak nyaman menyesal pinjem disini layanan tidak sopan nyerocos mulu,negative,0.9843,0.0157,True
+1,negative,sepadan,sepadan,positive,0.1694,0.8306,False
+1,negative,sudah 3 bulan ini saya nunggu masih belum bisa di daftar ulang admin tolong lah,bulan nunggu belum daftar ulang,negative,0.8778,0.1222,True
+5,positive,membantu dalam kondisi,membantu kondisi,positive,0.0091,0.9909,True
+1,negative,"saya udah pake kredivo lama,terus akhir akhir ini limit ga bisa di gunakan lagi,limit ada tapi di tolak terus buat apa? apk ga jelas",kredivo lama terus akhir akhir limit tidak gunakan limit tapi tolak terus aplikasi tidak jelas,negative,0.9615,0.0385,True
+5,positive,sangat puwas dengan aplikasi kredvo,puwas aplikasi kredvo,positive,0.2483,0.7517,True
+1,negative,sama sekali tidak berguna,tidak berguna,negative,0.9476,0.0524,True
+5,positive,sangat membantu danudah di gunakan.,membantu danudah gunakan,positive,0.0034,0.9966,True
+1,negative,kalo emg ga ACC jgn kasih pesan iklan pribadi bilang kalo saya terpilih sbg nasabah kamu rugi saya sdh menyerahkan data di aplikasi tapi ga di acc,emg tidak setuju jangan kasih pesan iklan pribadi bilang terpilih sbg nasabah rugi menyerahkan data aplikasi tapi tidak setuju,negative,0.9927,0.0073,True
+1,negative,hati hati bunga besar,hati hati bunga besar,negative,0.9307,0.0693,True
+5,positive,"1 kata, mantap 🙏",kata mantap,positive,0.04,0.96,True
+1,negative,abal abal,abal abal,positive,0.1734,0.8266,False
+1,negative,neror paling sangar giliran udh di bayar mau dk pake lagi susah,neror sangar giliran bayar dk sulit,negative,0.9299,0.0701,True
+5,positive,Mudah & cepat Proses Registrasinya. pencairan cepat & bunganya kecil.,mudah cepat proses registrasinya cair cepat bunga kecil,positive,0.0005,0.9995,True
+1,negative,jangan pernah berpikir untuk pinjol gaes. gua udah ngalamin. telat 1 hari bunga 1 bulan. tenor 9 bulan jadi 12 bulan. udah lipat. denda telat 37 ribu sehari. gak akan ada keringanan sama sekali. kalo di total dari gua pinjem 3 juta gua bayar udah hampir 6 juta semuanyaa. gak ekspek banget bisa kek gitu bunganya. akirnya gua jual motor. gua gak mau lagi berurusan di sini. bunga 0.3 hanyalah tulisan doang. buktinya bahkan tidak bisa di screenshot. APLIKASI INI ADA DC NYA JANGAN COBA,jangan pernah berpikir pinjol gaes ngalamin telat hari bunga bulan tenor bulan bulan lipat denda telat ribu sehari tidak keringanan total pinjem juta bayar hampir juta semuanyaa tidak ekspek kek gitu bunga akirnya jual motor tidak berurusan sini bunga hanyalah tulisan buktinya bahkan tidak screenshot aplikasi penagih jangan coba,negative,0.9743,0.0257,True
+5,positive,Bagus cuma ngajuin lgi gak bisa,bagus ngajuin tidak,positive,0.0788,0.9212,True
+1,negative,"limit tidak bisa dipakai, pdahal baru aja daftar",limit tidak dipakai pdahal baru daftar,negative,0.9867,0.0133,True
+5,positive,pelayanan cepat,layanan cepat,positive,0.0155,0.9845,True
+5,positive,mudah,mudah,positive,0.0079,0.9921,True
+5,positive,Terimakasih sangat membantu,terimakasih membantu,positive,0.0049,0.9951,True
+5,positive,"mantap,, terima kasih,, yuk limit bisa digunakan kembali,ditunggu yah",mantap terima kasih yuk limit digunakan kembali ditunggu,positive,0.0193,0.9807,True
+1,negative,kenapa tidak dapat di instal,tidak instal,negative,0.8616,0.1384,True
+1,negative,DARI AWAL SAMPE SEKARANG BELUM PERNAH ACC!. GAK KAYA APK LAIN. PARAH.,awal sampe sekarang belum pernah setuju tidak kaya aplikasi buruk,negative,0.9982,0.0018,True
+5,positive,josss gandoss poko nya,jos gandoss poko,positive,0.2886,0.7114,True
+1,negative,CS nya sangat tidak memuaskan main matikan telepon tanpa berkata sedikit pun,layanan tidak memuaskan main matikan telepon tanpa berkata sedikit,negative,0.6552,0.3448,True
+1,negative,bunga terlalu tinggi,bunga terlalu tinggi,negative,0.9467,0.0533,True
+1,negative,"kenapa saat sy sedang perlu untuk isi pulsa malah di tolak, tidak bisa isi pulsa, padahal sebelumya baik2 aja",perlu isi pulsa malah tolak tidak isi pulsa padahal sebelumya baik,negative,0.9989,0.0011,True
+1,negative,telat bayar aja di bekukan mending tiktok sama shopi,telat bayar bekukan mending tiktok shopi,negative,0.9565,0.0435,True
+5,positive,sangat membantu tidak ribet terimakasih kredivo 😊🙏🏻,membantu tidak rumit terimakasih kredivo,positive,0.0116,0.9884,True
+5,positive,mantaplah,mantaplah,positive,0.1694,0.8306,True
+1,negative,belum pernah pinjm tapi di tolak,belum pernah pinjm tapi tolak,negative,0.9896,0.0104,True
+1,negative,"Kecewa banget sama kredivo. Saya Top Up Gopay 1 juta. Limit di kredivo sdh Terpotong, Tapi Dana nya belum masuk ke gopay saya. saya belum menerima dana nya, tapi saya harus membayar tagihan 1 juta.",kecewa kredivo top up gopay juta limit kredivo terpotong tapi dana belum masuk gopay belum menerima dana tapi harus membayar tagihan juta,positive,0.1766,0.8234,False
+1,negative,"saya sudah membayar tapi tagihan saya masih aktif, tolong perbaiki",membayar tapi tagihan aktif perbaiki,negative,0.921,0.079,True
+5,positive,mudah dan ngak ribet,mudah ngak rumit,positive,0.0067,0.9933,True
+5,positive,respon cepat,respons cepat,positive,0.0449,0.9551,True
+1,negative,"Dc nya sangat buruk ga ada sopan santunnya, sudah dibayar dibilang masih ada tangihan, masuk hukum aja sana.",penagih jelek tidak sopan santunnya dibayar dibilang tangihan masuk hukum sana,negative,0.9765,0.0235,True
+1,negative,"kredivo aplikasi paling buruk !!! akun saya di blokir permanen ,gara"" telat bayar ,,bukan kaga di bayar ! tpi sudah lunas ,skrng akun di blokir !!! kredivo, busuk, buruk, jelek ,sampah tukang tipu ,rentenir !!!!!!!",kredivo aplikasi jelek akun blokir permanen gara telat bayar bukan kaga bayar tapi lunas skrng akun blokir kredivo busuk jelek jelek jelek tukang tipu rentenir,negative,0.9994,0.0006,True
+5,positive,layanan puas smg limitku bisa naik dan bisa pengajuan lagi,layanan puas smg limitku naik pengajuan,positive,0.0237,0.9763,True
+1,negative,kalu gak niat buat aplikasi mending gak usah buat . daftar aja gak bisa.. nunggu ulang 3 bulan lgi.. aplikasi aneh,kalu tidak niat aplikasi mending tidak usah daftar tidak nunggu ulang bulan aplikasi aneh,negative,0.9939,0.0061,True
+1,negative,tidak puas karna saya tidak bertransaksi di kredivo entah kenapa,tidak puas tidak bertransaksi kredivo entah,negative,0.9097,0.0903,True
+1,negative,gak bener pake ini sialan,tidak benar sialan,negative,0.9132,0.0868,True
+1,negative,Di blokir permanent tanpa tau sebab kesalahannya krn apa,blokir permanent tanpa tau kesalahannya,negative,0.7487,0.2513,True
+1,negative,sudah lunas semua tetap ga bisa digunakan..,lunas tetap tidak digunakan,negative,0.7153,0.2847,True
+1,negative,Akun saya di blokir,akun blokir,negative,0.9888,0.0112,True
+1,negative,Aneh bayar awal malah diblokir permanen wkkkk,aneh bayar awal malah blokir permanen wk,negative,0.9986,0.0014,True
+5,positive,lumayan menarik,lumayan menarik,positive,0.0086,0.9914,True
+1,negative,ganggu ditelpon mulu pdhl aplikasi udh lama dihapus dan gk ada transaksi apapun,ganggu ditelpon mulu padahal aplikasi lama dihapus tidak transaksi apapun,negative,0.989,0.011,True
+1,negative,bekerja,bekerja,positive,0.1694,0.8306,False
+5,positive,selalu amanah,selalu amanah,positive,0.1497,0.8503,True
+1,negative,terjadi penolakan pengajuan to ga tau apa alasannya,terjadi penolakan pengajuan to tidak tau alasannya,negative,0.8869,0.1131,True
+1,negative,sangat tidak berguna apk ini,tidak berguna aplikasi,negative,0.9632,0.0368,True
+1,negative,"Sudah Lunas, tp pas minjem lg ditolak",lunas tapi pas minjem tolak,negative,0.993,0.007,True
+1,negative,"hei kredivo , saya kredit HP 12 bulan . kenapa di tagihan ada 14 Bulan ???",hei kredivo kredit hp bulan tagihan bulan,positive,0.1291,0.8709,False
+1,negative,gila ini parah pengajuan selalu gagal padahal seumur hidup gak pernah pinjam online ehh katanya nunggu 29 hari dicoba lagi nunggu lagi parah parah uninstal aja dah gak jelas.,gila buruk pengajuan selalu gagal padahal seumur hidup tidak pernah pinjam online ehh katanya nunggu hari dicoba nunggu buruk buruk uninstal dah tidak jelas,negative,0.9994,0.0006,True
+1,negative,baru ngujin tapi ditolak..gak jadilah.cari tmpt lain aj.tolong data saya dihapus segera terimakasih.👍👍,baru ngujin tapi tolak tidak jadilah cari tmpt data dihapus segera terimakasih,negative,0.9832,0.0168,True
+5,positive,"terimakasih sudah membantu saya,semoga limitnya di tambah lagi dan tenornya di perpanjang",terimakasih membantu semoga limit tambah tenornya perpanjang,positive,0.0023,0.9977,True
+1,negative,"telat bayar didenda tambahan cicilan 1 bulan, plus vocer hangus. jahat sih menurut saya! jahat banget!",telat bayar didenda tambahan cicilan bulan plus vocer hangus jahat menurut jahat,negative,0.8926,0.1074,True
+1,negative,"udah di lunasin di blokir permanen,terkunci semua selamnya .ya alhamdulilah lepas dari pinjol jika di blokir semua ,kamu tidak gajian wokwokwok gk ada nasabah",lunasin blokir permanen terkunci selamnya alhamdulilah lepas pinjol blokir tidak gajian wokwokwok tidak nasabah,negative,0.9909,0.0091,True
+5,positive,topp,topp,positive,0.1694,0.8306,True
+5,positive,bunga nya rendah cocok buat usaha,bunga rendah cocok usaha,negative,0.7314,0.2686,False
+1,negative,"aplikasi gk jelas telat 1 hari aja denda 106.000, cicilan yg harus nya 6 bln nambah jadi 7 bulan kapok pake aplikasi ini.",aplikasi tidak jelas telat hari denda cicilan harus bulan nambah bulan menyesal aplikasi,negative,0.9962,0.0038,True
+1,negative,aplikasi tolol pembayaran lancar malah akun di blokir permanen!,aplikasi tolol pembayaran lancar malah akun blokir permanen,negative,0.9993,0.0007,True
+5,positive,pencairan nya cepat pengajuan nya ga ribet...the best buat pinjaman,cair cepat pengajuan tidak rumit the terbaik pinjaman,positive,0.0173,0.9827,True
+1,negative,ini kenapa ya kredivo ya ngeleg koneksinya aneh padahal sudah pake wife loh tolong bantuannya terimakasih,kredivo ngeleg koneksinya aneh padahal wife loh bantuannya terimakasih,negative,0.8214,0.1786,True
+1,negative,"sulit di acc ,kecewa kecewa",sulit setuju kecewa kecewa,negative,0.999,0.001,True
+1,negative,aplikasi buruk saya hubungi cs tapi yang bales bot terus menerus begitu juga syaa udah masukan pin dan no hp yang benar dianggap sama system bahwa pin salah Padahal benar bukannya makin bagus malah makin bobrok,aplikasi jelek hubungi layanan tapi bales bot terus menerus begitu syaa masukan pin no hp benar dianggap system bahwa pin salah padahal benar bukannya makin bagus malah makin bobrok,negative,0.9858,0.0142,True
+5,positive,kredivo 👍,kredivo,positive,0.0438,0.9562,True
+5,positive,baguss,baguss,positive,0.1694,0.8306,True
+5,positive,Alhamdulillah Limit pinjeman ku sudah naik lagi,alhamdulillah limit pinjeman ku naik,positive,0.0817,0.9183,True
+1,negative,"daftar di tolak,cape2 isi data2,,,, sueeeeeeee",daftar tolak cape isi data sue,negative,0.9832,0.0168,True
+1,negative,baru telat 1 bulan padahal tagihan kecil udah Dateng kerumah aja buat malu costumer aja kredivo,baru telat bulan padahal tagihan kecil dateng kerumah malu costumer kredivo,negative,0.9941,0.0059,True
+1,negative,baru daftar langsung di tolak atau tidak di setujui,baru daftar langsung tolak tidak setujui,negative,0.9958,0.0042,True
+5,positive,kredivo sangat membantu,kredivo membantu,positive,0.0054,0.9946,True
+5,positive,satset,satset,positive,0.1694,0.8306,True
+5,positive,"Terima kasih banyak, anda banyak membantu",terima kasih banyak banyak membantu,positive,0.0035,0.9965,True
+5,positive,"puas dengan aplikasi ini sangat,sangat membantu asal kita tepat waktu dalam pembayaran,,limit akan terus naik ketika lunas.",puas aplikasi membantu asal tepat pembayaran limit terus naik lunas,positive,0.0069,0.9931,True
+1,negative,limit nya dikitt,limit dikitt,positive,0.2593,0.7407,False
+1,negative,sangat buruk telat udah jelas mau di bayar masih terus3x di SMS wa innailaihi rojiun,jelek telat jelas bayar terus sms whatsapp innailaihi rojiun,negative,0.9822,0.0178,True
+5,positive,okk josss mantap cs ny sat ser,okk jos mantap layanan ny sat ser,positive,0.0218,0.9782,True
+1,negative,confuse,confuse,positive,0.1694,0.8306,False
+5,positive,"ok, tapi kenapa akun saya jadi C ya, padahal saya tidak pernha terlambat bayar tagihan",oke tapi akun padahal tidak pernha terlambat bayar tagihan,negative,0.9967,0.0033,False
+1,negative,Akun di tangguhkan terus terusan,akun tangguhkan terus terusan,negative,0.9435,0.0565,True
+5,positive,"rekomendasi banget,pengajuan mudah dan bunga rendah",rekomendasi pengajuan mudah bunga rendah,positive,0.0627,0.9373,True
+1,negative,"ketika d pakai buat byr shope/tiktok dgn voucer yg sangat murah tdk bs , tp ketika d pakai buat kredi pinjam lngsng cair dgn bunga yg tinggi . sangat2 mengecewakan",byr shope tiktok voucer murah tidak tapi kredi pinjam lngsng cair bunga tinggi mengecewakan,negative,0.9403,0.0597,True
+1,negative,"tidak bisa masuk ke menu beranda , pasti ada tulisan refresh melulu dari awal instal , sudah di refresh tetap begitu sama saja",tidak masuk menu beranda pasti tulisan refresh melulu awal instal refresh tetap begitu,negative,0.5167,0.4833,True
+1,negative,"semakin lama pengguna, semakin naik suku bunga. kalo dulu kredivo selalu direkomendasikan, kalo sekarang jangan lagi, karena suku bunga makin naik",semakin lama pengguna semakin naik suku bunga dulu kredivo selalu direkomendasikan sekarang jangan suku bunga makin naik,positive,0.059,0.941,False
+5,positive,the best dri pada yg lain,the terbaik dri,positive,0.0155,0.9845,True
+1,negative,Berisik bayar ga telat ngespam nya kek orang nunngak gapernah bayar,berisik bayar tidak telat ngespam kek orang nunngak gapernah bayar,negative,0.9948,0.0052,True
+1,negative,dari nabi Adam sampai jaman prabowo pengajuan selalu di tolak,nabi adam sampai jaman prabowo pengajuan selalu tolak,negative,0.9888,0.0112,True

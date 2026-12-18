@@ -1,0 +1,11 @@
+{
+  "architecture": "Bidirectional LSTM (2-layer + Masked Mean/Max Pooling)",
+  "vocab_size": 947,
+  "max_len": 64,
+  "embed_dim": 96,
+  "hidden_dim": 64,
+  "num_layers": 2,
+  "dropout": 0.35,
+  "best_epoch": 5,
+  "seed": 42
+}

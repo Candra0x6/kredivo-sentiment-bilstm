@@ -1,0 +1,204 @@
+{
+  "dataset": {
+    "raw_shape": [
+      2000,
+      6
+    ],
+    "raw_rating_counts": {
+      "1": 1000,
+      "5": 1000
+    },
+    "after_empty_removal": 1982,
+    "after_deduplication": 1486,
+    "clean_class_counts": {
+      "negative": 936,
+      "positive": 550
+    },
+    "split": {
+      "train": 1114,
+      "val": 148,
+      "test": 224
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.892857,
+    "precision_macro": 0.882377,
+    "recall_macro": 0.902504,
+    "f1_macro": 0.888557,
+    "precision_positive": 0.804124,
+    "recall_positive": 0.939759,
+    "f1_positive": 0.866667,
+    "precision_negative": 0.96063,
+    "recall_negative": 0.865248,
+    "f1_negative": 0.910448,
+    "confusion_matrix": [
+      [
+        122,
+        19
+      ],
+      [
+        5,
+        78
+      ]
+    ]
+  },
+  "history": {
+    "train_loss": [
+      0.5557897826606538,
+      0.32901652903702355,
+      0.2710944303383305,
+      0.24506674212014012,
+      0.21335483953704526,
+      0.17649258515351124,
+      0.16809541794941285,
+      0.15473368602070817,
+      0.13359769016397277,
+      0.12869655775638628,
+      0.11350839318878132,
+      0.1035807605973266,
+      0.09949319382972306,
+      0.10085684868976928,
+      0.09000538051115012,
+      0.0883122859806946,
+      0.07177100239966995,
+      0.09516432099512492
+    ],
+    "val_loss": [
+      0.32458040520951553,
+      0.2304463990636774,
+      0.20012928787115458,
+      0.18657805065850955,
+      0.1547002315118506,
+      0.1649772355685363,
+      0.20412916106146736,
+      0.21229198252832568,
+      0.1753153098193375,
+      0.17116438859217875,
+      0.19657720867040995,
+      0.26788536036336746,
+      0.20470333099365234,
+      0.22465253279015823,
+      0.22798457318866575,
+      0.2538976427671072,
+      0.24408085603971738,
+      0.2284792025347014
+    ],
+    "train_acc": [
+      0.7360861759425493,
+      0.8626570915619389,
+      0.9039497307001796,
+      0.9021543985637342,
+      0.9129263913824057,
+      0.9380610412926391,
+      0.9380610412926391,
+      0.9434470377019749,
+      0.9533213644524237,
+      0.9506283662477558,
+      0.9587073608617595,
+      0.9614003590664273,
+      0.9605026929982047,
+      0.9605026929982047,
+      0.9694793536804309,
+      0.966786355475763,
+      0.9775583482944344,
+      0.9605026929982047
+    ],
+    "val_acc": [
+      0.8581081081081081,
+      0.8986486486486487,
+      0.9121621621621622,
+      0.9256756756756757,
+      0.9324324324324325,
+      0.9459459459459459,
+      0.9324324324324325,
+      0.9391891891891891,
+      0.9391891891891891,
+      0.9391891891891891,
+      0.9459459459459459,
+      0.9391891891891891,
+      0.9459459459459459,
+      0.9459459459459459,
+      0.9459459459459459,
+      0.9459459459459459,
+      0.9459459459459459,
+      0.9459459459459459
+    ],
+    "val_f1": [
+      0.8532231404958678,
+      0.8893044128646223,
+      0.9048608020570637,
+      0.9212727888195754,
+      0.9276637341153471,
+      0.9412115193644488,
+      0.9271079590228526,
+      0.9341344014241211,
+      0.9341344014241211,
+      0.9341344014241211,
+      0.9412115193644488,
+      0.9335826477187734,
+      0.9412115193644488,
+      0.9412115193644488,
+      0.9412115193644488,
+      0.9412115193644488,
+      0.9412115193644488,
+      0.9412115193644488
+    ]
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n    negative     0.9606    0.8652    0.9104       141\n    positive     0.8041    0.9398    0.8667        83\n\n    accuracy                         0.8929       224\n   macro avg     0.8824    0.9025    0.8886       224\nweighted avg     0.9026    0.8929    0.8942       224\n",
+  "sample_predictions": [
+    {
+      "raw_text": "Aplikasi sangat membantu, proses pencairan cepat dan mudah digunakan.",
+      "clean_text": "aplikasi membantu proses cair cepat mudah digunakan",
+      "label": "positive",
+      "confidence": 0.9982372522354126,
+      "prob_negative": 0.0017627471825107932,
+      "prob_positive": 0.9982372522354126,
+      "expected": "positive"
+    },
+    {
+      "raw_text": "Mantap sekali Kredivo, limit besar dan cicilan lancar tanpa kendala.",
+      "clean_text": "mantap kredivo limit besar cicilan lancar tanpa kendala",
+      "label": "positive",
+      "confidence": 0.9884290099143982,
+      "prob_negative": 0.011571002192795277,
+      "prob_positive": 0.9884290099143982,
+      "expected": "positive"
+    },
+    {
+      "raw_text": "Parah aplikasi sering error, bunga mencekik dan pencairan dipersulit!",
+      "clean_text": "buruk aplikasi sering error bunga berat cair dipersulit",
+      "label": "negative",
+      "confidence": 0.9797231554985046,
+      "prob_negative": 0.9797231554985046,
+      "prob_positive": 0.02027689665555954,
+      "expected": "negative"
+    },
+    {
+      "raw_text": "Kecewa banget limit tiba tiba diblokir padahal tidak pernah telat bayar.",
+      "clean_text": "kecewa limit tiba tiba blokir padahal tidak pernah telat bayar",
+      "label": "negative",
+      "confidence": 0.9997953772544861,
+      "prob_negative": 0.9997953772544861,
+      "prob_positive": 0.0002046073495876044,
+      "expected": "negative"
+    },
+    {
+      "raw_text": "Aplikasi tidak bagus, pelayanan lambat dan susah login setelah update.",
+      "clean_text": "aplikasi tidak bagus layanan lambat sulit masuk setelah pembaruan",
+      "label": "negative",
+      "confidence": 0.8822238445281982,
+      "prob_negative": 0.8822238445281982,
+      "prob_positive": 0.11777618527412415,
+      "expected": "negative"
+    },
+    {
+      "raw_text": "Terima kasih Kredivo sangat bermanfaat di saat darurat.",
+      "clean_text": "terima kasih kredivo manfaat darurat",
+      "label": "positive",
+      "confidence": 0.9968230724334717,
+      "prob_negative": 0.003176938509568572,
+      "prob_positive": 0.9968230724334717,
+      "expected": "positive"
+    }
+  ]
+}
